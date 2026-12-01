@@ -1,4 +1,4 @@
-Hey, it's kinda cold out here, no?
+Hello there, traveler!
 
 My home's at [ctn.sh](https://ctn.sh). There isn't really much there but at least it's something :)
 
