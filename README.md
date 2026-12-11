@@ -11,7 +11,7 @@ Here are some stats:
 <img src="https://skillicons.dev/icons?i=go" />
 
 ## Somewhat know
-<img src="https://skillicons.dev/icons?i=html,css,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,sqlite" />
 
 ## Want to learn:
 <img src="https://skillicons.dev/icons?perline=8&i=cs,js,ts,dart,flutter,kotlin" />
